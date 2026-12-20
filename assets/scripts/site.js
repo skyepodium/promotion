@@ -1854,13 +1854,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.local.title': '기기에 저장되는 정보',
     'eivilPrivacy.local.body':
       '브라우징 기능과 앱 재실행 후 복원을 위해 다음 정보가 사용자의 기기에 저장될 수 있습니다.',
-    'eivilPrivacy.local.item.tabs': '열린 탭의 제목과 주소, 현재 선택된 탭',
+    'eivilPrivacy.local.item.tabs': '열린 탭과 최근 닫은 탭(최대 10개)의 제목과 주소, 현재 선택된 탭',
     'eivilPrivacy.local.item.library': '방문 기록, 북마크, 저장된 사이트 아이콘',
     'eivilPrivacy.local.item.website':
       '쿠키, 캐시, 로컬 저장소와 기타 웹사이트 데이터(iPhone과 iPad에서는 WebKit이, Android에서는 Android System WebView가 관리합니다)',
     'eivilPrivacy.local.item.settings': '언어와 앱 동작에 필요한 설정',
     'eivilPrivacy.local.backup':
-      'Android에서 기기 백업을 켜 두면 열린 탭, 방문 기록, 북마크와 설정이 기기 백업과 새 기기로의 이전에 포함될 수 있습니다. 로그인 상태가 담긴 쿠키와 기타 웹사이트 데이터는 백업에서 제외됩니다. 백업은 기기 설정에서 끌 수 있으며, 개발자는 백업 내용에 접근하지 않습니다.',
+      'Android에서 기기 백업을 켜 두면 열린 탭, 최근 닫은 탭, 방문 기록, 북마크와 설정이 기기 백업과 새 기기로의 이전에 포함될 수 있습니다. 로그인 상태가 담긴 쿠키와 기타 웹사이트 데이터는 백업에서 제외됩니다. 백업은 기기 설정에서 끌 수 있으며, 개발자는 백업 내용에 접근하지 않습니다.',
     'eivilPrivacy.network.title': '인터넷 연결과 제3자 웹사이트',
     'eivilPrivacy.network.body':
       'Eivil은 사용자가 입력하거나 선택한 웹주소에 연결합니다. 웹페이지를 열면 주소, 네트워크 주소, 브라우저가 보내는 표준 요청 정보가 해당 웹사이트에 전달될 수 있으며, Android에서는 Android System WebView가 요청에 앱 식별자(dev.eivil.mobile)를 함께 보낼 수 있습니다. 검색어는 설정에서 고른 검색 제공자에게 전달됩니다. 기본 검색 제공자는 기기의 지역에 따라 다르며(대부분의 지역은 Google, 한국은 NAVER, 중국 본토는 Baidu) 설정에서 바꿀 수 있습니다. 검색어 추천이 켜져 있으면(기본값) 주소창에 입력하는 동안 입력한 내용이 추천 검색어를 보여 주기 위해 선택한 검색 제공자에게 전송됩니다. 이 기능은 NAVER, Yahoo! JAPAN, DuckDuckGo에서만 동작하며, 웹 주소로 보이는 글자는 전송되지 않습니다. 설정 > 검색 엔진에서 끌 수 있습니다. 이러한 제3자의 정보 처리는 각 웹사이트와 검색 제공자의 개인정보 처리방침을 따릅니다.',
@@ -1876,7 +1876,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil에는 개발자가 운영하는 광고 SDK, 분석 SDK 또는 사용자 추적 도구가 포함되어 있지 않습니다. 방문한 웹사이트는 자체 광고, 분석 또는 추적 기술을 사용할 수 있습니다.',
     'eivilPrivacy.delete.title': '정보 삭제',
     'eivilPrivacy.delete.body':
-      '설정의 브라우징 데이터 지우기를 사용하면 방문 기록, 쿠키, 캐시와 기타 웹사이트 데이터를 삭제할 수 있습니다. 북마크는 앱에서 개별적으로 삭제할 수 있습니다. 앱을 삭제하면 Eivil이 기기에 저장한 정보도 함께 삭제됩니다.',
+      '설정의 브라우징 데이터 지우기를 사용하면 방문 기록, 최근 닫은 탭, 쿠키, 캐시와 기타 웹사이트 데이터를 삭제할 수 있습니다. 북마크는 앱에서 개별적으로 삭제할 수 있습니다. 앱을 삭제하면 Eivil이 기기에 저장한 정보도 함께 삭제됩니다.',
     'eivilPrivacy.children.title': '아동의 개인정보',
     'eivilPrivacy.children.body':
       'Eivil은 아동을 포함한 사용자로부터 개인정보를 개발자에게 의도적으로 수집하지 않습니다. 방문한 웹사이트에는 각 사이트의 연령 요건과 개인정보 처리방침이 적용됩니다.',
@@ -1886,7 +1886,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '문의',
     'eivilPrivacy.contact.body': '개인정보 처리방침에 관한 문의는 이메일로 보내 주세요.',
     'eivilPrivacy.updated':
-      '시행일: 2026년 11월 28일',
+      '시행일: 2026년 12월 20일',
     'eivilPrivacy.backCta': 'Eivil 소개로 돌아가기',
   },
   en: {
@@ -1916,13 +1916,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.local.title': 'Information stored on your device',
     'eivilPrivacy.local.body':
       'The following information may be stored on your device to provide browsing features and restore the app after relaunch:',
-    'eivilPrivacy.local.item.tabs': 'Titles and addresses of open tabs and the currently selected tab',
+    'eivilPrivacy.local.item.tabs': 'Titles and addresses of open tabs and of up to 10 recently closed tabs, and the currently selected tab',
     'eivilPrivacy.local.item.library': 'Browsing history, bookmarks, and saved site icons',
     'eivilPrivacy.local.item.website':
       'Cookies, caches, local storage, and other website data, managed by WebKit on iPhone and iPad and by Android System WebView on Android',
     'eivilPrivacy.local.item.settings': 'Language and settings required for app behavior',
     'eivilPrivacy.local.backup':
-      'On Android, if device backup is on, your open tabs, history, bookmarks, and settings may be included in your device backup and in transfers to a new device. Cookies, which hold sign-in sessions, and other website data are excluded. You can turn backup off in your device settings, and the developer has no access to backup contents.',
+      'On Android, if device backup is on, your open tabs, recently closed tabs, history, bookmarks, and settings may be included in your device backup and in transfers to a new device. Cookies, which hold sign-in sessions, and other website data are excluded. You can turn backup off in your device settings, and the developer has no access to backup contents.',
     'eivilPrivacy.network.title': 'Internet connections and third-party websites',
     'eivilPrivacy.network.body':
       'Eivil connects to web addresses you enter or select. When you open a page, its address, your network address, and standard browser request information may be sent to that website; on Android, Android System WebView may also include the app identifier (dev.eivil.mobile) in requests. Search terms are sent to the search provider chosen in Settings. The default depends on your device region (Google in most regions, NAVER in Korea, Baidu in mainland China), and you can change it in Settings. While Search Suggestions is on (the default), what you type in the address bar is sent to the chosen search provider as you type, to show suggested searches. This works only with NAVER, Yahoo! JAPAN, and DuckDuckGo; text that looks like a web address is not sent. You can turn it off in Settings > Search Engine. Third parties process this information under their own privacy policies.',
@@ -1938,7 +1938,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil contains no developer-operated advertising SDK, analytics SDK, or user-tracking tool. Websites you visit may use their own advertising, analytics, or tracking technologies.',
     'eivilPrivacy.delete.title': 'Deleting information',
     'eivilPrivacy.delete.body':
-      'Clear Browsing Data in Settings removes history, cookies, caches, and other website data. You can delete bookmarks individually in the app. Deleting Eivil also deletes information the app stored on your device.',
+      'Clear Browsing Data in Settings removes history, recently closed tabs, cookies, caches, and other website data. You can delete bookmarks individually in the app. Deleting Eivil also deletes information the app stored on your device.',
     'eivilPrivacy.children.title': "Children's privacy",
     'eivilPrivacy.children.body':
       'Eivil does not intentionally collect personal information for the developer from any user, including children. Websites you visit apply their own age requirements and privacy policies.',
@@ -1948,7 +1948,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contact',
     'eivilPrivacy.contact.body': 'Email us with questions about this Privacy Policy.',
     'eivilPrivacy.updated':
-      'Effective date: November 28, 2026',
+      'Effective date: December 20, 2026',
     'eivilPrivacy.backCta': 'Back to Eivil',
   },
   ja: {
@@ -1978,13 +1978,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.local.title': '端末に保存される情報',
     'eivilPrivacy.local.body':
       '閲覧機能とアプリ再起動後の復元のため、次の情報が端末に保存される場合があります。',
-    'eivilPrivacy.local.item.tabs': '開いているタブのタイトルとアドレス、現在選択中のタブ',
+    'eivilPrivacy.local.item.tabs': '開いているタブと最近閉じたタブ（最大10件）のタイトルとアドレス、現在選択中のタブ',
     'eivilPrivacy.local.item.library': '閲覧履歴、ブックマーク、保存されたサイトアイコン',
     'eivilPrivacy.local.item.website':
       'Cookie、キャッシュ、ローカルストレージなどのウェブサイトデータ（iPhoneとiPadではWebKit、AndroidではAndroid System WebViewが管理）',
     'eivilPrivacy.local.item.settings': '言語およびアプリの動作に必要な設定',
     'eivilPrivacy.local.backup':
-      'Androidで端末のバックアップを有効にしている場合、開いているタブ、履歴、ブックマーク、設定が端末のバックアップや新しい端末への移行に含まれることがあります。ログイン状態を保持するCookieやその他のウェブサイトデータはバックアップから除外されます。バックアップは端末の設定でオフにでき、開発者がバックアップの内容にアクセスすることはありません。',
+      'Androidで端末のバックアップを有効にしている場合、開いているタブ、最近閉じたタブ、履歴、ブックマーク、設定が端末のバックアップや新しい端末への移行に含まれることがあります。ログイン状態を保持するCookieやその他のウェブサイトデータはバックアップから除外されます。バックアップは端末の設定でオフにでき、開発者がバックアップの内容にアクセスすることはありません。',
     'eivilPrivacy.network.title': 'インターネット接続と第三者ウェブサイト',
     'eivilPrivacy.network.body':
       'Eivilは入力または選択したウェブアドレスへ接続します。ページを開くと、アドレス、ネットワークアドレス、ブラウザの標準的なリクエスト情報がそのサイトへ送信される場合があり、AndroidではAndroid System WebViewがリクエストにアプリ識別子（dev.eivil.mobile）を含めることがあります。検索語句は設定で選んだ検索プロバイダへ送信されます。既定の検索プロバイダは端末の地域によって異なり（多くの地域ではGoogle、韓国ではNAVER、中国本土ではBaidu）、設定で変更できます。「検索候補」がオン（既定）のときは、検索候補を表示するため、アドレスバーに入力中の内容が選んだ検索プロバイダへ送信されます。この機能はNAVER、Yahoo! JAPAN、DuckDuckGoでのみ動作し、ウェブアドレスと見なされる内容は送信されません。「設定」>「検索エンジン」でオフにできます。第三者による情報処理には各社のプライバシーポリシーが適用されます。',
@@ -2000,7 +2000,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivilには開発者が運用する広告SDK、分析SDK、ユーザー追跡ツールは含まれません。閲覧したウェブサイトは独自の広告、分析、追跡技術を使用する場合があります。',
     'eivilPrivacy.delete.title': '情報の削除',
     'eivilPrivacy.delete.body':
-      '設定の「ブラウジングデータを消去」で履歴、Cookie、キャッシュなどのウェブサイトデータを削除できます。ブックマークはアプリ内で個別に削除できます。Eivilを削除すると、アプリが端末に保存した情報も削除されます。',
+      '設定の「ブラウジングデータを消去」で履歴、最近閉じたタブ、Cookie、キャッシュなどのウェブサイトデータを削除できます。ブックマークはアプリ内で個別に削除できます。Eivilを削除すると、アプリが端末に保存した情報も削除されます。',
     'eivilPrivacy.children.title': '子どものプライバシー',
     'eivilPrivacy.children.body':
       'Eivilは子どもを含む利用者から、開発者のために個人情報を意図的に収集しません。閲覧先には各サイトの年齢要件とプライバシーポリシーが適用されます。',
@@ -2009,7 +2009,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'お問い合わせ',
     'eivilPrivacy.contact.body': '本プライバシーポリシーに関するご質問はメールでお問い合わせください。',
     'eivilPrivacy.updated':
-      '発効日：2026年11月28日',
+      '発効日：2026年12月20日',
     'eivilPrivacy.backCta': 'Eivil の紹介へ戻る',
   },
   zh: {
@@ -2035,13 +2035,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil 不会向开发者发送或收集您的姓名、电子邮件、联系人、位置、设备标识符、浏览历史或使用分析数据，也不要求创建账户。',
     'eivilPrivacy.local.title': '设备上存储的信息',
     'eivilPrivacy.local.body': '为了提供浏览功能并在重新启动后恢复 App，以下信息可能存储在您的设备上。',
-    'eivilPrivacy.local.item.tabs': '打开标签页的标题和地址，以及当前选择的标签页',
+    'eivilPrivacy.local.item.tabs': '打开的标签页和最近关闭的标签页（最多 10 个）的标题和地址，以及当前选择的标签页',
     'eivilPrivacy.local.item.library': '浏览历史、书签和保存的网站图标',
     'eivilPrivacy.local.item.website':
       'Cookie、缓存、本地存储和其他网站数据（在 iPhone 和 iPad 上由 WebKit 管理，在 Android 上由 Android System WebView 管理）',
     'eivilPrivacy.local.item.settings': '语言和 App 运行所需的设置',
     'eivilPrivacy.local.backup':
-      '在 Android 上，如果开启了设备备份，打开的标签页、历史记录、书签和设置可能会包含在设备备份以及迁移到新设备的数据中。保存登录状态的 Cookie 和其他网站数据不会包含在备份中。您可以在设备设置中关闭备份，开发者无法访问备份内容。',
+      '在 Android 上，如果开启了设备备份，打开的标签页、最近关闭的标签页、历史记录、书签和设置可能会包含在设备备份以及迁移到新设备的数据中。保存登录状态的 Cookie 和其他网站数据不会包含在备份中。您可以在设备设置中关闭备份，开发者无法访问备份内容。',
     'eivilPrivacy.network.title': '互联网连接和第三方网站',
     'eivilPrivacy.network.body':
       'Eivil 会连接您输入或选择的网址。打开网页时，该地址、您的网络地址和浏览器发送的标准请求信息可能会传给相应网站；在 Android 上，Android System WebView 还可能在请求中附带应用标识符（dev.eivil.mobile）。搜索词会发送给您在设置中选择的搜索服务商。默认搜索服务商因设备所在地区而异（大多数地区为 Google，韩国为 NAVER，中国大陆为百度），可在设置中更改。开启“搜索建议”（默认开启）时，您在地址栏输入的内容会在输入过程中发送给所选的搜索服务商，以显示搜索建议。此功能仅适用于 NAVER、Yahoo! JAPAN 和 DuckDuckGo；看起来像网址的内容不会发送。可在“设置”>“搜索引擎”中关闭。第三方将根据其各自的隐私政策处理这些信息。',
@@ -2057,7 +2057,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil 不包含由开发者运营的广告 SDK、分析 SDK 或用户跟踪工具。您访问的网站可能使用自己的广告、分析或跟踪技术。',
     'eivilPrivacy.delete.title': '删除信息',
     'eivilPrivacy.delete.body':
-      '在设置中使用“清除浏览数据”可删除历史记录、Cookie、缓存和其他网站数据。书签可在 App 中逐个删除。删除 Eivil 也会删除该 App 在设备上存储的信息。',
+      '在设置中使用“清除浏览数据”可删除历史记录、最近关闭的标签页、Cookie、缓存和其他网站数据。书签可在 App 中逐个删除。删除 Eivil 也会删除该 App 在设备上存储的信息。',
     'eivilPrivacy.children.title': '儿童隐私',
     'eivilPrivacy.children.body':
       'Eivil 不会有意为开发者收集任何用户（包括儿童）的个人信息。您访问的网站适用其各自的年龄要求和隐私政策。',
@@ -2066,7 +2066,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '联系我们',
     'eivilPrivacy.contact.body': '如对本隐私政策有疑问，请发送电子邮件联系我们。',
     'eivilPrivacy.updated':
-      '生效日期：2026年11月28日',
+      '生效日期：2026年12月20日',
     'eivilPrivacy.backCta': '返回 Eivil 介绍',
   },
   'zh-TW': {
@@ -2092,13 +2092,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil 不會向開發者傳送或收集您的姓名、電子郵件、聯絡人、位置、裝置識別碼、瀏覽記錄或使用分析資料，也不要求建立帳號。',
     'eivilPrivacy.local.title': '裝置上儲存的資訊',
     'eivilPrivacy.local.body': '為了提供瀏覽功能並在重新啟動後復原 App，以下資訊可能儲存在您的裝置上。',
-    'eivilPrivacy.local.item.tabs': '開啟分頁的標題和網址，以及目前選取的分頁',
+    'eivilPrivacy.local.item.tabs': '開啟的分頁和最近關閉的分頁（最多 10 個）的標題和網址，以及目前選取的分頁',
     'eivilPrivacy.local.item.library': '瀏覽記錄、書籤和儲存的網站圖示',
     'eivilPrivacy.local.item.website':
       'Cookie、快取、本機儲存空間和其他網站資料（在 iPhone 和 iPad 上由 WebKit 管理，在 Android 上由 Android System WebView 管理）',
     'eivilPrivacy.local.item.settings': '語言和 App 運作所需的設定',
     'eivilPrivacy.local.backup':
-      '在 Android 上，如果開啟了裝置備份，開啟的分頁、瀏覽記錄、書籤和設定可能會包含在裝置備份以及移轉到新裝置的資料中。保存登入狀態的 Cookie 和其他網站資料不會包含在備份中。您可以在裝置設定中關閉備份，開發者無法存取備份內容。',
+      '在 Android 上，如果開啟了裝置備份，開啟的分頁、最近關閉的分頁、瀏覽記錄、書籤和設定可能會包含在裝置備份以及移轉到新裝置的資料中。保存登入狀態的 Cookie 和其他網站資料不會包含在備份中。您可以在裝置設定中關閉備份，開發者無法存取備份內容。',
     'eivilPrivacy.network.title': '網際網路連線和第三方網站',
     'eivilPrivacy.network.body':
       'Eivil 會連線到您輸入或選取的網址。開啟網頁時，該網址、您的網路位址和瀏覽器傳送的標準要求資訊可能會傳給該網站；在 Android 上，Android System WebView 也可能在要求中附上應用程式識別碼（dev.eivil.mobile）。搜尋詞會傳送給您在設定中選擇的搜尋服務供應商。預設搜尋服務供應商依裝置所在地區而異（多數地區為 Google，韓國為 NAVER，中國大陸為百度），可在設定中變更。開啟「搜尋建議」（預設開啟）時，您在網址列輸入的內容會在輸入過程中傳送給所選的搜尋服務供應商，以顯示搜尋建議。此功能僅適用於 NAVER、Yahoo! JAPAN 和 DuckDuckGo；看起來像網址的內容不會傳送。可在「設定」>「搜尋引擎」中關閉。第三方會依其各自的隱私權政策處理這些資訊。',
@@ -2114,7 +2114,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil 不包含由開發者營運的廣告 SDK、分析 SDK 或使用者追蹤工具。您造訪的網站可能使用自己的廣告、分析或追蹤技術。',
     'eivilPrivacy.delete.title': '刪除資訊',
     'eivilPrivacy.delete.body':
-      '在設定中使用「清除瀏覽資料」可刪除瀏覽記錄、Cookie、快取和其他網站資料。書籤可在 App 中逐一刪除。刪除 Eivil 也會刪除該 App 在裝置上儲存的資訊。',
+      '在設定中使用「清除瀏覽資料」可刪除瀏覽記錄、最近關閉的分頁、Cookie、快取和其他網站資料。書籤可在 App 中逐一刪除。刪除 Eivil 也會刪除該 App 在裝置上儲存的資訊。',
     'eivilPrivacy.children.title': '兒童隱私權',
     'eivilPrivacy.children.body':
       'Eivil 不會有意為開發者收集任何使用者（包括兒童）的個人資訊。您造訪的網站適用其各自的年齡要求和隱私權政策。',
@@ -2123,7 +2123,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '聯絡我們',
     'eivilPrivacy.contact.body': '如對本隱私權政策有疑問，請傳送電子郵件與我們聯絡。',
     'eivilPrivacy.updated':
-      '生效日期：2026年11月28日',
+      '生效日期：2026年12月20日',
     'eivilPrivacy.backCta': '返回 Eivil 介紹',
   },
   fr: {
@@ -2154,13 +2154,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.local.title': "Informations stockées sur l'appareil",
     'eivilPrivacy.local.body':
       "Les informations suivantes peuvent être stockées sur votre appareil pour permettre la navigation et restaurer l'app après son redémarrage :",
-    'eivilPrivacy.local.item.tabs': "Titres et adresses des onglets ouverts et onglet actuellement sélectionné",
+    'eivilPrivacy.local.item.tabs': "Titres et adresses des onglets ouverts et des onglets récemment fermés (10 au maximum), et onglet actuellement sélectionné",
     'eivilPrivacy.local.item.library': 'Historique de navigation, favoris et icônes de sites enregistrées',
     'eivilPrivacy.local.item.website':
       'Cookies, caches, stockage local et autres données de sites, gérés par WebKit sur iPhone et iPad et par Android System WebView sur Android',
     'eivilPrivacy.local.item.settings': "Langue et réglages nécessaires au fonctionnement de l'app",
     'eivilPrivacy.local.backup':
-      "Sur Android, si la sauvegarde de l'appareil est activée, vos onglets ouverts, votre historique, vos favoris et vos réglages peuvent être inclus dans la sauvegarde de l'appareil et lors d'un transfert vers un nouvel appareil. Les cookies, qui conservent vos connexions, et les autres données de sites en sont exclus. Vous pouvez désactiver la sauvegarde dans les réglages de l'appareil, et le développeur n'a pas accès à son contenu.",
+      "Sur Android, si la sauvegarde de l'appareil est activée, vos onglets ouverts, vos onglets récemment fermés, votre historique, vos favoris et vos réglages peuvent être inclus dans la sauvegarde de l'appareil et lors d'un transfert vers un nouvel appareil. Les cookies, qui conservent vos connexions, et les autres données de sites en sont exclus. Vous pouvez désactiver la sauvegarde dans les réglages de l'appareil, et le développeur n'a pas accès à son contenu.",
     'eivilPrivacy.network.title': 'Connexions Internet et sites tiers',
     'eivilPrivacy.network.body':
       "Eivil se connecte aux adresses que vous saisissez ou sélectionnez. Lorsque vous ouvrez une page, son adresse, votre adresse réseau et les informations de requête standard du navigateur peuvent être envoyées au site ; sur Android, Android System WebView peut aussi inclure l'identifiant de l'app (dev.eivil.mobile) dans les requêtes. Les recherches sont envoyées au moteur choisi dans Réglages. Le moteur par défaut dépend de la région de l'appareil (Google dans la plupart des régions, NAVER en Corée, Baidu en Chine continentale) et peut être modifié dans Réglages. Lorsque Suggestions de recherche est activé (par défaut), le texte saisi dans la barre d’adresse est envoyé au moteur choisi pendant la saisie, pour afficher des suggestions. Cela ne fonctionne qu’avec NAVER, Yahoo! JAPAN et DuckDuckGo ; le texte qui ressemble à une adresse web n’est pas envoyé. Vous pouvez le désactiver dans Réglages > Moteur de recherche. Ces tiers traitent ces informations selon leurs propres politiques de confidentialité.",
@@ -2176,7 +2176,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       "Eivil ne contient aucun SDK publicitaire, SDK d'analyse ou outil de suivi exploité par le développeur. Les sites visités peuvent utiliser leurs propres technologies de publicité, d'analyse ou de suivi.",
     'eivilPrivacy.delete.title': 'Suppression des informations',
     'eivilPrivacy.delete.body':
-      "Effacer les données de navigation dans Réglages supprime l'historique, les cookies, les caches et les autres données de sites. Les favoris peuvent être supprimés individuellement. Supprimer Eivil efface également les informations stockées par l'app sur votre appareil.",
+      "Effacer les données de navigation dans Réglages supprime l'historique, les onglets récemment fermés, les cookies, les caches et les autres données de sites. Les favoris peuvent être supprimés individuellement. Supprimer Eivil efface également les informations stockées par l'app sur votre appareil.",
     'eivilPrivacy.children.title': 'Confidentialité des enfants',
     'eivilPrivacy.children.body':
       "Eivil ne collecte intentionnellement aucune information personnelle pour le développeur, y compris auprès des enfants. Les sites visités appliquent leurs propres limites d'âge et politiques de confidentialité.",
@@ -2186,7 +2186,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contact',
     'eivilPrivacy.contact.body': 'Envoyez-nous un e-mail pour toute question concernant cette politique.',
     'eivilPrivacy.updated':
-      "Date d'entrée en vigueur : 28 novembre 2026",
+      "Date d'entrée en vigueur : 20 décembre 2026",
     'eivilPrivacy.backCta': 'Retour à Eivil',
   },
   es: {
@@ -2217,13 +2217,13 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.local.title': 'Información almacenada en tu dispositivo',
     'eivilPrivacy.local.body':
       'La siguiente información puede guardarse en tu dispositivo para permitir la navegación y restaurar la app después de reiniciarla:',
-    'eivilPrivacy.local.item.tabs': 'Títulos y direcciones de pestañas abiertas y pestaña seleccionada',
+    'eivilPrivacy.local.item.tabs': 'Títulos y direcciones de las pestañas abiertas y de las cerradas recientemente (10 como máximo), y pestaña seleccionada',
     'eivilPrivacy.local.item.library': 'Historial de navegación, marcadores e iconos de sitios guardados',
     'eivilPrivacy.local.item.website':
       'Cookies, cachés, almacenamiento local y otros datos de sitios, gestionados por WebKit en iPhone y iPad y por Android System WebView en Android',
     'eivilPrivacy.local.item.settings': 'Idioma y ajustes necesarios para el funcionamiento de la app',
     'eivilPrivacy.local.backup':
-      'En Android, si la copia de seguridad del dispositivo está activada, tus pestañas abiertas, historial, marcadores y ajustes pueden incluirse en la copia de seguridad y en la transferencia a un dispositivo nuevo. Las cookies, que guardan tus sesiones iniciadas, y otros datos de sitios quedan excluidos. Puedes desactivar la copia de seguridad en los ajustes del dispositivo, y el desarrollador no tiene acceso a su contenido.',
+      'En Android, si la copia de seguridad del dispositivo está activada, tus pestañas abiertas, pestañas cerradas recientemente, historial, marcadores y ajustes pueden incluirse en la copia de seguridad y en la transferencia a un dispositivo nuevo. Las cookies, que guardan tus sesiones iniciadas, y otros datos de sitios quedan excluidos. Puedes desactivar la copia de seguridad en los ajustes del dispositivo, y el desarrollador no tiene acceso a su contenido.',
     'eivilPrivacy.network.title': 'Conexiones a Internet y sitios de terceros',
     'eivilPrivacy.network.body':
       'Eivil se conecta a las direcciones que escribes o seleccionas. Al abrir una página, su dirección, tu dirección de red y la información estándar de solicitud del navegador pueden enviarse al sitio; en Android, Android System WebView también puede incluir el identificador de la app (dev.eivil.mobile) en las solicitudes. Las búsquedas se envían al proveedor elegido en Ajustes. El predeterminado depende de la región del dispositivo (Google en la mayoría de las regiones, NAVER en Corea, Baidu en China continental) y puedes cambiarlo en Ajustes. Con Sugerencias de búsqueda activado (opción predeterminada), lo que escribes en la barra de direcciones se envía al proveedor elegido mientras escribes, para mostrar sugerencias. Solo funciona con NAVER, Yahoo! JAPAN y DuckDuckGo; el texto que parece una dirección web no se envía. Puedes desactivarlo en Ajustes > Motor de búsqueda. Esos terceros tratan la información según sus propias políticas de privacidad.',
@@ -2239,7 +2239,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
       'Eivil no contiene SDK de publicidad, SDK de análisis ni herramientas de seguimiento operadas por el desarrollador. Los sitios visitados pueden usar sus propias tecnologías de publicidad, análisis o seguimiento.',
     'eivilPrivacy.delete.title': 'Eliminar información',
     'eivilPrivacy.delete.body':
-      'Borrar datos de navegación en Ajustes elimina el historial, las cookies, las cachés y otros datos de sitios. Los marcadores pueden eliminarse individualmente. Al eliminar Eivil también se borra la información guardada por la app en tu dispositivo.',
+      'Borrar datos de navegación en Ajustes elimina el historial, las pestañas cerradas recientemente, las cookies, las cachés y otros datos de sitios. Los marcadores pueden eliminarse individualmente. Al eliminar Eivil también se borra la información guardada por la app en tu dispositivo.',
     'eivilPrivacy.children.title': 'Privacidad infantil',
     'eivilPrivacy.children.body':
       'Eivil no recopila intencionadamente información personal para el desarrollador de ningún usuario, incluidos menores. Los sitios visitados aplican sus propios requisitos de edad y políticas de privacidad.',
@@ -2249,7 +2249,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contacto',
     'eivilPrivacy.contact.body': 'Envíanos un correo si tienes preguntas sobre esta Política de privacidad.',
     'eivilPrivacy.updated':
-      'Fecha de entrada en vigor: 28 de noviembre de 2026',
+      'Fecha de entrada en vigor: 20 de diciembre de 2026',
     'eivilPrivacy.backCta': 'Volver a Eivil',
   },
 };
