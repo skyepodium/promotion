@@ -6,11 +6,11 @@ const T = {
    "support": "Support",
    "privacy": "Privacy Policy",
    "home": "About the game",
-   "hook": "They signed a note promising the sky, and they were smiling. On the due date, the teacher came for something else.",
+   "hook": "They signed a note promising the sky, and they were smiling. On the due date, the teacher asked for something else.",
    "ah": "The inspector who summons Yama",
    "ap": "Seodam is a secret royal inspector in old Korea. When she slams her medallion to the ground, the court of Yama, King of the Dead, opens. Whoever is wrong gets taken. That includes her.",
    "bh": "Find the lie, then break it",
-   "bp": "Connect what you heard with what you saw, and put the right evidence in front of them. Your opponent keeps changing excuses. Get it wrong four times and Seodam is dragged away.",
+   "bp": "Connect what you heard with what you saw, and present the right evidence. Your opponent keeps changing their story. Get it wrong four times and Seodam is dragged away.",
    "ch": "Slam it with your own hands",
    "cp": "The faster you tap, the more the world around her disappears.",
    "dh": "One complete case, free",
@@ -23,7 +23,7 @@ const T = {
    "s4": "Seodam pays for a wrong answer",
    "s5": "Yundo steps in",
    "s6": "The teacher falls apart",
-   "contact": "If something isn’t working or you have a question, email us. It helps to include your iPhone model and its iOS version.",
+   "contact": "If something isn’t working or you have a question, email us. It helps to include your iPhone or iPad model and its software version.",
    "page.title": "Yama’s Secret Inspector"
   },
   "ko": {
@@ -49,7 +49,7 @@ const T = {
    "s4": "틀린 값을 치르는 서담",
    "s5": "막아서는 윤도",
    "s6": "무너지는 훈장",
-   "contact": "잘 안 되는 게 있거나 궁금한 점이 있으면 메일로 알려 주세요. 쓰시는 iPhone 기종과 iOS 버전을 같이 적어 주시면 도움이 돼요.",
+   "contact": "잘 안 되는 게 있거나 궁금한 점이 있으면 메일로 알려 주세요. 쓰시는 iPhone이나 iPad 기종과 소프트웨어 버전을 같이 적어 주시면 도움이 돼요.",
    "page.title": "염라의 암행어사"
   },
   "ja": {
@@ -60,11 +60,11 @@ const T = {
    "home": "ゲームについて",
    "hook": "返せなければ空を渡す。その証文に、みんな笑って名前を書いた。返す日の朝、先生が求めたのは空ではなかった。",
    "ah": "閻魔を呼ぶ暗行御史",
-   "ap": "暗行御史は、身分を隠して不正を暴く朝鮮王朝の役人。ソダムが馬牌を地面に叩きつけると、閻魔の裁きが開きます。間違えた者は連れていかれます。ソダムも例外ではありません。",
+   "ap": "暗行御史は、身分を隠して不正を暴く朝鮮王朝の役人。ソダムが馬牌を地面に叩きつけると、閻魔の裁きが始まります。間違えた者は連れていかれます。ソダムも例外ではありません。",
    "bh": "嘘を見つけて、崩す",
    "bp": "聞いた言葉と見た物をつなぎ、正しい証拠を突きつけましょう。相手は言い訳を変えながら粘ります。四度間違えると、ソダムが連れていかれます。",
    "ch": "自分の手で叩きつける馬牌",
-   "cp": "速く叩くほど、ソダムのまわりの世界が消えていきます。",
+   "cp": "速く叩くほど、ソダムの周りの世界が消えていきます。",
    "dh": "事件一話、無料",
    "dp": "最初の事件は「つち天 そら地」。音声は韓国語で、文字は六つの言語に対応しています。広告、課金、アカウント登録はなく、オフラインで遊べます。",
    "shots": "ゲーム画面",
@@ -75,7 +75,7 @@ const T = {
    "s4": "間違いの代償を払うソダム",
    "s5": "立ちはだかるユンド",
    "s6": "崩れていく先生",
-   "contact": "うまく動かないときやご質問があるときは、メールでご連絡ください。お使いのiPhoneの機種とiOSのバージョンも書いていただけると助かります。",
+   "contact": "うまく動かないときやご質問があるときは、メールでご連絡ください。お使いのiPhoneまたはiPadの機種とソフトウェアのバージョンも書いていただけると助かります。",
    "page.title": "閻魔の暗行御史"
   },
   "zh-Hant": {
@@ -90,7 +90,7 @@ const T = {
    "bh": "找出謊言，把它拆穿",
    "bp": "把聽到的話和看到的東西連起來，拿出正確的證據。對手會不斷換藉口硬撐。錯四次，被拖走的就是書潭。",
    "ch": "親手砸下馬牌",
-   "cp": "敲得越快，書潭身邊的世界就一點一點消失。",
+   "cp": "砸得越快，書潭身邊的世界就消失得越多。",
    "dh": "完整案件一則，免費",
    "dp": "第一個案件是「土地的天，天空的地」。韓語配音，文字支援六種語言。沒有廣告、沒有內購、不需帳號，離線也能玩。",
    "shots": "遊戲畫面",
@@ -101,7 +101,7 @@ const T = {
    "s4": "書潭為答錯付出代價",
    "s5": "挺身阻擋的允道",
    "s6": "逐漸崩潰的夫子",
-   "contact": "如果遇到問題或有疑問，請寄電子郵件告訴我們。附上你的 iPhone 型號和 iOS 版本會更有幫助。",
+   "contact": "如果遇到問題或有疑問，請寄電子郵件告訴我們。附上你的 iPhone 或 iPad 型號和軟體版本會更有幫助。",
    "page.title": "閻羅的暗行御史"
   },
   "fr": {
@@ -127,7 +127,7 @@ const T = {
    "s4": "Seodam paie une mauvaise réponse",
    "s5": "Yundo s’interpose",
    "s6": "Le maître s’effondre",
-   "contact": "Un problème ou une question ? Écrivez-nous. Si possible, indiquez le modèle de votre iPhone et sa version d’iOS.",
+   "contact": "Un problème ou une question ? Écrivez-nous. Si possible, indiquez le modèle de votre iPhone ou iPad et sa version logicielle.",
    "page.title": "L’inspectrice secrète de Yama"
   },
   "es": {
@@ -136,13 +136,13 @@ const T = {
    "support": "Ayuda",
    "privacy": "Política de privacidad",
    "home": "Sobre el juego",
-   "hook": "Firmaron sonriendo un pagaré que prometía el cielo. El día de pagar, el maestro pidió otra cosa.",
+   "hook": "Firmaron sonriendo un pagaré que prometía el cielo. El día de pago, el maestro pidió otra cosa.",
    "ah": "La inspectora que llama a Yama",
    "ap": "Seodam es una inspectora real que viaja en secreto por la antigua Corea. Cuando golpea el suelo con su medallón, se abre el tribunal de Yama, el rey de los muertos. A quien se equivoca, se lo llevan. A ella también.",
-   "bh": "Encuentra la mentira y rómpela",
+   "bh": "Encuentra la mentira y desmóntala",
    "bp": "Une lo que oíste con lo que viste y muestra la prueba correcta. Tu rival cambia de excusa una y otra vez. Con cuatro errores, se llevan a Seodam.",
    "ch": "Golpea con tus propias manos",
-   "cp": "Cuanto más rápido golpeas, más desaparece el mundo a su alrededor.",
+   "cp": "Cuanto más rápido golpeas, más desaparece el mundo alrededor de Seodam.",
    "dh": "Un caso completo, gratis",
    "dp": "El primer caso es “Tierra arriba, Cielo abajo”. Las voces están en coreano y los textos, en seis idiomas. Sin anuncios, sin compras, sin cuenta. Se juega sin conexión.",
    "shots": "En el juego",
@@ -153,7 +153,7 @@ const T = {
    "s4": "Seodam paga por una respuesta equivocada",
    "s5": "Yundo se interpone",
    "s6": "El maestro se derrumba",
-   "contact": "Si algo no funciona o tienes alguna pregunta, escríbenos. Si puedes, indica el modelo de tu iPhone y la versión de iOS.",
+   "contact": "Si algo no funciona o tienes alguna pregunta, escríbenos. Si puedes, indica el modelo de tu iPhone o iPad y su versión de software.",
    "page.title": "La inspectora secreta de Yama"
   }
  },
