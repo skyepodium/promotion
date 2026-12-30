@@ -2769,6 +2769,73 @@ const SITE_TRANSLATION_OVERRIDES = {
   },
 };
 
+const HOME_YAMA_TRANSLATIONS = {
+  ko: {
+    'home.yama.title': '염라의 암행어사',
+    'home.yama.body': '마패를 내려쳐 염라를 부르고, 거짓말을 깨는 조선 추리 게임입니다. iPhone과 iPad에서 무료로 할 수 있습니다.',
+  },
+  en: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Slam the medallion, summon Yama and break the lie. A mystery game set in old Korea, free on iPhone and iPad.',
+  },
+  ja: {
+    'home.yama.title': '閻魔の暗行御史',
+    'home.yama.body': '馬牌を叩きつけて閻魔を呼び、嘘を暴く、朝鮮王朝時代の推理ゲーム。iPhoneとiPadで無料で遊べます。',
+  },
+  zh: {
+    'home.yama.title': '閻羅的暗行御史',
+    'home.yama.body': '砸下马牌，召唤阎罗，拆穿谎言。一款以朝鲜王朝为背景的推理游戏，可在 iPhone 和 iPad 上免费游玩。',
+  },
+  'zh-TW': {
+    'home.yama.title': '閻羅的暗行御史',
+    'home.yama.body': '把馬牌砸向地面，請閻羅升堂，拆穿謊言。以朝鮮時代為背景的推理遊戲，可在 iPhone 和 iPad 上免費遊玩。',
+  },
+  vi: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Đập tấm lệnh bài xuống đất, gọi Diêm Vương và vạch trần lời nói dối. Trò chơi suy luận lấy bối cảnh thời Joseon, dành cho iPhone và iPad.',
+  },
+  es: {
+    'home.yama.title': 'La inspectora secreta de Yama',
+    'home.yama.body': 'Golpea el suelo con el medallón, llama a Yama y desmonta la mentira. Un juego de misterio en la antigua Corea, gratis para iPhone y iPad.',
+  },
+  fr: {
+    'home.yama.title': 'L’inspectrice secrète de Yama',
+    'home.yama.body': 'Frappez le sol du médaillon, appelez Yama et démontez le mensonge. Un jeu d’enquête dans l’ancienne Corée, gratuit sur iPhone et iPad.',
+  },
+  de: {
+    'home.yama.title': 'Yamas Geheiminspektorin',
+    'home.yama.body': 'Medaillon auf den Boden schlagen, Yama rufen, die Lüge aufdecken. Ein Krimispiel im alten Korea, kostenlos für iPhone und iPad.',
+  },
+  pt: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Bata o medalhão no chão, invoque Yama e desmonte a mentira. Um jogo de mistério na antiga Coreia, grátis para iPhone e iPad.',
+  },
+  id: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Hantamkan medali ke tanah, panggil Yama, dan bongkar kebohongannya. Gim misteri berlatar Korea zaman dulu, gratis untuk iPhone dan iPad.',
+  },
+  it: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Sbatti il medaglione a terra, evoca Yama e smonta la bugia. Un gioco investigativo nell’antica Corea, gratis per iPhone e iPad.',
+  },
+  th: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'ฟาดเหรียญตราลงพื้น เรียกพญายม แล้วเปิดโปงคำโกหก เกมสืบสวนในเกาหลียุคโบราณ เล่นฟรีบน iPhone และ iPad',
+  },
+  ar: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'اضرب الأرض بالميدالية، واستدعِ ياما، واكشف الكذبة. لعبة تحقيق تدور في كوريا القديمة، مجانية على iPhone وiPad.',
+  },
+  ru: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Ударьте медальоном о землю, призовите Яму, владыку мёртвых, и раскройте ложь. Детективная игра о старой Корее, бесплатно для iPhone и iPad.',
+  },
+  tr: {
+    'home.yama.title': 'Yama’s Secret Inspector',
+    'home.yama.body': 'Madalyonu yere vur, Yama’yı çağır ve yalanı ortaya çıkar. Eski Kore’de geçen bir gizem oyunu, iPhone ve iPad’de ücretsiz.',
+  },
+};
+
 for (const [language, translations] of Object.entries(PRIVACY_TRANSLATIONS)) {
   TRANSLATIONS[language] = {
     ...TRANSLATIONS.en,
@@ -2794,6 +2861,14 @@ for (const [language, translations] of Object.entries(EIVIL_PRIVACY_TRANSLATIONS
 }
 
 for (const [language, translations] of Object.entries(SITE_TRANSLATION_OVERRIDES)) {
+  TRANSLATIONS[language] = {
+    ...TRANSLATIONS.en,
+    ...(TRANSLATIONS[language] || {}),
+    ...translations,
+  };
+}
+
+for (const [language, translations] of Object.entries(HOME_YAMA_TRANSLATIONS)) {
   TRANSLATIONS[language] = {
     ...TRANSLATIONS.en,
     ...(TRANSLATIONS[language] || {}),
