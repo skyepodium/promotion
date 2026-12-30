@@ -1870,7 +1870,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       '카메라, 마이크, 위치와 파일',
     'eivilPrivacy.permissions.body':
-      'iPhone과 iPad에서는 방문한 웹사이트가 카메라, 마이크 또는 위치를 요청할 수 있으며, 기기가 먼저 허용 여부를 묻습니다. 허용하면 그 정보는 해당 웹사이트로만 전달되고 개발자에게는 전송되지 않습니다. Android 앱은 카메라, 마이크, 위치 권한을 요청하지 않으므로 웹사이트도 이를 사용할 수 없습니다. 웹사이트에는 사용자가 직접 고른 파일만 올라가며, 다운로드한 파일과 사진 보관함에 저장하기로 고른 이미지는 기기에 저장됩니다.',
+      '방문한 웹사이트가 카메라, 마이크 또는 위치를 요청할 수 있으며, 기기나 Eivil이 먼저 허용 여부를 묻습니다. Android 앱에서는 Eivil이 어느 웹사이트의 요청인지 알려 주고, 앱에 아직 권한이 없으면 기기가 한 번 더 묻습니다. 허용하면 그 정보는 해당 웹사이트로만 전달되고 개발자에게는 전송되지 않습니다. 웹사이트에는 사용자가 직접 고른 파일만 올라가며, 다운로드한 파일과 사진 보관함에 저장하기로 고른 이미지는 기기에 저장됩니다.',
     'eivilPrivacy.tracking.title': '광고, 분석 및 추적',
     'eivilPrivacy.tracking.body':
       'Eivil에는 개발자가 운영하는 광고 SDK, 분석 SDK 또는 사용자 추적 도구가 포함되어 있지 않습니다. 방문한 웹사이트는 자체 광고, 분석 또는 추적 기술을 사용할 수 있습니다.',
@@ -1886,7 +1886,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '문의',
     'eivilPrivacy.contact.body': '개인정보 처리방침에 관한 문의는 이메일로 보내 주세요.',
     'eivilPrivacy.updated':
-      '시행일: 2026년 12월 20일',
+      '시행일: 2026년 12월 31일',
     'eivilPrivacy.backCta': 'Eivil 소개로 돌아가기',
   },
   en: {
@@ -1932,7 +1932,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       'Camera, microphone, location, and files',
     'eivilPrivacy.permissions.body':
-      'On iPhone and iPad, a website you visit may ask for the camera, microphone, or location, and your device asks you first. If you allow it, that information goes only to that website, never to the developer. The Android app does not request camera, microphone, or location permissions, so websites cannot use them there. Only files you choose are uploaded to websites, and downloaded files and images you choose to save to your photo library are stored on your device.',
+      'A website you visit may ask for the camera, microphone, or location, and you are asked first. In the Android app, Eivil tells you which website is asking, and if the app does not have the permission yet, your device asks once more. If you allow it, that information goes only to that website, never to the developer. Only files you choose are uploaded to websites, and downloaded files and images you choose to save to your photo library are stored on your device.',
     'eivilPrivacy.tracking.title': 'Advertising, analytics, and tracking',
     'eivilPrivacy.tracking.body':
       'Eivil contains no developer-operated advertising SDK, analytics SDK, or user-tracking tool. Websites you visit may use their own advertising, analytics, or tracking technologies.',
@@ -1948,7 +1948,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contact',
     'eivilPrivacy.contact.body': 'Email us with questions about this Privacy Policy.',
     'eivilPrivacy.updated':
-      'Effective date: December 20, 2026',
+      'Effective date: December 31, 2026',
     'eivilPrivacy.backCta': 'Back to Eivil',
   },
   ja: {
@@ -1994,7 +1994,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       'カメラ、マイク、位置情報、ファイル',
     'eivilPrivacy.permissions.body':
-      'iPhoneとiPadでは、閲覧中のウェブサイトがカメラ、マイク、位置情報を求めることがあり、その前に端末が許可を確認します。許可した情報はそのウェブサイトにのみ送られ、開発者へは送信されません。Androidアプリはカメラ、マイク、位置情報の権限を求めないため、ウェブサイトもこれらを使用できません。ウェブサイトへアップロードされるのは自分で選んだファイルのみで、ダウンロードしたファイルと写真ライブラリへの保存を選んだ画像は端末に保存されます。',
+      '閲覧中のウェブサイトがカメラ、マイク、位置情報を求めることがあり、その前に端末またはEivilが許可を確認します。Androidアプリでは、どのウェブサイトが求めているのかをEivilが表示し、アプリにまだ権限がない場合は端末がもう一度確認します。許可した情報はそのウェブサイトにのみ送られ、開発者へは送信されません。ウェブサイトへアップロードされるのは自分で選んだファイルのみで、ダウンロードしたファイルと写真ライブラリへの保存を選んだ画像は端末に保存されます。',
     'eivilPrivacy.tracking.title': '広告、分析、トラッキング',
     'eivilPrivacy.tracking.body':
       'Eivilには開発者が運用する広告SDK、分析SDK、ユーザー追跡ツールは含まれません。閲覧したウェブサイトは独自の広告、分析、追跡技術を使用する場合があります。',
@@ -2009,7 +2009,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'お問い合わせ',
     'eivilPrivacy.contact.body': '本プライバシーポリシーに関するご質問はメールでお問い合わせください。',
     'eivilPrivacy.updated':
-      '発効日：2026年12月20日',
+      '発効日：2026年12月31日',
     'eivilPrivacy.backCta': 'Eivil の紹介へ戻る',
   },
   zh: {
@@ -2051,7 +2051,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       '相机、麦克风、位置和文件',
     'eivilPrivacy.permissions.body':
-      '在 iPhone 和 iPad 上，您访问的网站可能请求使用相机、麦克风或位置，设备会先征求您的同意。若您允许，这些信息只会传给该网站，不会发送给开发者。Android App 不请求相机、麦克风或位置权限，因此网站也无法使用它们。只有您亲自选择的文件才会上传到网站；下载的文件以及您选择存入照片图库的图片会保存在设备上。',
+      '您访问的网站可能请求使用相机、麦克风或位置，使用前，设备或 Eivil 会先征求您的同意。在 Android App 中，Eivil 会告诉您是哪个网站在请求；如果 App 尚未获得相应权限，设备会再次询问。若您允许，这些信息只会传给该网站，不会发送给开发者。只有您亲自选择的文件才会上传到网站；下载的文件以及您选择存入照片图库的图片会保存在设备上。',
     'eivilPrivacy.tracking.title': '广告、分析和跟踪',
     'eivilPrivacy.tracking.body':
       'Eivil 不包含由开发者运营的广告 SDK、分析 SDK 或用户跟踪工具。您访问的网站可能使用自己的广告、分析或跟踪技术。',
@@ -2066,7 +2066,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '联系我们',
     'eivilPrivacy.contact.body': '如对本隐私政策有疑问，请发送电子邮件联系我们。',
     'eivilPrivacy.updated':
-      '生效日期：2026年12月20日',
+      '生效日期：2026年12月31日',
     'eivilPrivacy.backCta': '返回 Eivil 介绍',
   },
   'zh-TW': {
@@ -2108,7 +2108,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       '相機、麥克風、位置和檔案',
     'eivilPrivacy.permissions.body':
-      '在 iPhone 和 iPad 上，您造訪的網站可能要求使用相機、麥克風或位置，裝置會先徵求您的同意。若您允許，這些資訊只會傳給該網站，不會傳送給開發者。Android App 不要求相機、麥克風或位置權限，因此網站也無法使用。只有您親自選取的檔案才會上傳到網站；下載的檔案以及您選擇存入照片圖庫的圖片會儲存在裝置上。',
+      '您造訪的網站可能要求使用相機、麥克風或位置，使用前，裝置或 Eivil 會先徵求您的同意。在 Android App 中，Eivil 會告訴您是哪個網站提出要求；如果 App 尚未取得相應權限，裝置會再次詢問。若您允許，這些資訊只會傳給該網站，不會傳送給開發者。只有您親自選取的檔案才會上傳到網站；下載的檔案以及您選擇存入照片圖庫的圖片會儲存在裝置上。',
     'eivilPrivacy.tracking.title': '廣告、分析和追蹤',
     'eivilPrivacy.tracking.body':
       'Eivil 不包含由開發者營運的廣告 SDK、分析 SDK 或使用者追蹤工具。您造訪的網站可能使用自己的廣告、分析或追蹤技術。',
@@ -2123,7 +2123,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': '聯絡我們',
     'eivilPrivacy.contact.body': '如對本隱私權政策有疑問，請傳送電子郵件與我們聯絡。',
     'eivilPrivacy.updated':
-      '生效日期：2026年12月20日',
+      '生效日期：2026年12月31日',
     'eivilPrivacy.backCta': '返回 Eivil 介紹',
   },
   fr: {
@@ -2170,7 +2170,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       'Caméra, micro, position et fichiers',
     'eivilPrivacy.permissions.body':
-      "Sur iPhone et iPad, un site visité peut demander l'accès à la caméra, au micro ou à la position, et l'appareil vous demande d'abord votre accord. Si vous l'accordez, ces informations sont transmises uniquement à ce site, jamais au développeur. L'app Android ne demande pas les autorisations de caméra, de micro ni de position ; les sites ne peuvent donc pas les utiliser. Seuls les fichiers que vous choisissez sont envoyés aux sites, et les fichiers téléchargés ainsi que les images que vous choisissez d'enregistrer dans la photothèque sont stockés sur votre appareil.",
+      "Un site visité peut demander l'accès à la caméra, au micro ou à la position, et votre accord vous est d'abord demandé. Dans l'app Android, Eivil vous indique quel site fait la demande et, si l'app n'a pas encore l'autorisation, l'appareil vous la demande à son tour. Si vous l'accordez, ces informations sont transmises uniquement à ce site, jamais au développeur. Seuls les fichiers que vous choisissez sont envoyés aux sites, et les fichiers téléchargés ainsi que les images que vous choisissez d'enregistrer dans la photothèque sont stockés sur votre appareil.",
     'eivilPrivacy.tracking.title': 'Publicité, analyse et suivi',
     'eivilPrivacy.tracking.body':
       "Eivil ne contient aucun SDK publicitaire, SDK d'analyse ou outil de suivi exploité par le développeur. Les sites visités peuvent utiliser leurs propres technologies de publicité, d'analyse ou de suivi.",
@@ -2186,7 +2186,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contact',
     'eivilPrivacy.contact.body': 'Envoyez-nous un e-mail pour toute question concernant cette politique.',
     'eivilPrivacy.updated':
-      "Date d'entrée en vigueur : 20 décembre 2026",
+      "Date d'entrée en vigueur : 31 décembre 2026",
     'eivilPrivacy.backCta': 'Retour à Eivil',
   },
   es: {
@@ -2233,7 +2233,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.permissions.title':
       'Cámara, micrófono, ubicación y archivos',
     'eivilPrivacy.permissions.body':
-      'En iPhone y iPad, un sitio que visitas puede pedir la cámara, el micrófono o la ubicación, y el dispositivo te pregunta primero. Si lo permites, esa información solo va a ese sitio, nunca al desarrollador. La app de Android no solicita permisos de cámara, micrófono ni ubicación, así que los sitios no pueden usarlos. Solo se suben a los sitios los archivos que eliges, y los archivos descargados y las imágenes que decides guardar en la fototeca se almacenan en tu dispositivo.',
+      'Un sitio que visitas puede pedir la cámara, el micrófono o la ubicación, y primero se te pregunta. En la app de Android, Eivil te dice qué sitio lo pide y, si la app todavía no tiene el permiso, el dispositivo vuelve a preguntarte. Si lo permites, esa información solo va a ese sitio, nunca al desarrollador. Solo se suben a los sitios los archivos que eliges, y los archivos descargados y las imágenes que decides guardar en la fototeca se almacenan en tu dispositivo.',
     'eivilPrivacy.tracking.title': 'Publicidad, análisis y seguimiento',
     'eivilPrivacy.tracking.body':
       'Eivil no contiene SDK de publicidad, SDK de análisis ni herramientas de seguimiento operadas por el desarrollador. Los sitios visitados pueden usar sus propias tecnologías de publicidad, análisis o seguimiento.',
@@ -2249,7 +2249,7 @@ const EIVIL_PRIVACY_TRANSLATIONS = {
     'eivilPrivacy.contact.title': 'Contacto',
     'eivilPrivacy.contact.body': 'Envíanos un correo si tienes preguntas sobre esta Política de privacidad.',
     'eivilPrivacy.updated':
-      'Fecha de entrada en vigor: 20 de diciembre de 2026',
+      'Fecha de entrada en vigor: 31 de diciembre de 2026',
     'eivilPrivacy.backCta': 'Volver a Eivil',
   },
 };
