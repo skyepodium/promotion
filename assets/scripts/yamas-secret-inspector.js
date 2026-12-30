@@ -6,6 +6,7 @@ const T = {
    "support": "Support",
    "privacy": "Privacy Policy",
    "home": "About the game",
+   "store": "Download on the App Store",
    "hook": "They signed a note promising the sky, and they were smiling. On the due date, the teacher asked for something else.",
    "ah": "The inspector who summons Yama",
    "ap": "Seodam is a secret royal inspector in old Korea. When she slams her medallion to the ground, the court of Yama, King of the Dead, opens. Whoever is wrong gets taken. That includes her.",
@@ -32,6 +33,7 @@ const T = {
    "support": "문의",
    "privacy": "개인정보 처리방침",
    "home": "게임 소개",
+   "store": "App Store에서 받기",
    "hook": "못 갚으면 하늘을 준다는 문서에, 다들 웃으면서 이름을 적었어요. 갚는 날 아침, 훈장이 달라고 한 건 하늘이 아니었어요.",
    "ah": "염라를 부르는 암행어사",
    "ap": "서담이 마패를 내려치면 염라의 판결이 열려요. 틀린 사람은 끌려가요. 서담도 예외가 아니에요.",
@@ -58,6 +60,7 @@ const T = {
    "support": "サポート",
    "privacy": "プライバシーポリシー",
    "home": "ゲームについて",
+   "store": "App Storeからダウンロード",
    "hook": "返せなければ空を渡す。その証文に、みんな笑って名前を書いた。返す日の朝、先生が求めたのは空ではなかった。",
    "ah": "閻魔を呼ぶ暗行御史",
    "ap": "暗行御史は、身分を隠して不正を暴く朝鮮王朝の役人。ソダムが馬牌を地面に叩きつけると、閻魔の裁きが始まります。間違えた者は連れていかれます。ソダムも例外ではありません。",
@@ -84,6 +87,7 @@ const T = {
    "support": "支援",
    "privacy": "隱私權政策",
    "home": "遊戲介紹",
+   "store": "從 App Store 下載",
    "hook": "「還不出來，就給天空。」大家笑著在文書上簽了名。還米那天早上，夫子要的卻不是天空。",
    "ah": "能請閻羅升堂的暗行御史",
    "ap": "暗行御史是朝鮮時代隱藏身分、查辦不法的官員。書潭把馬牌砸向地面，閻羅的審判就此展開。錯的人會被帶走，書潭也不例外。",
@@ -110,6 +114,7 @@ const T = {
    "support": "Assistance",
    "privacy": "Politique de confidentialité",
    "home": "Le jeu",
+   "store": "Télécharger dans l’App Store",
    "hook": "Ils ont signé avec le sourire un acte qui promettait le ciel. À l’échéance, le maître réclame autre chose.",
    "ah": "L’inspectrice qui appelle Yama",
    "ap": "Seodam est inspectrice royale secrète dans l’ancienne Corée. Quand elle frappe le sol de son médaillon, le tribunal de Yama, roi des morts, s’ouvre. Celui qui a tort est emporté. Elle aussi, si elle se trompe.",
@@ -136,6 +141,7 @@ const T = {
    "support": "Ayuda",
    "privacy": "Política de privacidad",
    "home": "Sobre el juego",
+   "store": "Descárgalo en el App Store",
    "hook": "Firmaron sonriendo un pagaré que prometía el cielo. El día de pago, el maestro pidió otra cosa.",
    "ah": "La inspectora que llama a Yama",
    "ap": "Seodam es una inspectora real que viaja en secreto por la antigua Corea. Cuando golpea el suelo con su medallón, se abre el tribunal de Yama, el rey de los muertos. A quien se equivoca, se lo llevan. A ella también.",
@@ -162,6 +168,7 @@ const T = {
    "support": "Hilfe",
    "privacy": "Datenschutzerklärung",
    "home": "Über das Spiel",
+   "store": "Im App Store laden",
    "hook": "Lächelnd haben alle einen Schuldschein unterschrieben und den Himmel versprochen. Am Zahltag verlangte der Lehrer etwas anderes.",
    "ah": "Die Inspektorin, die Yama ruft",
    "ap": "Seodam reist als königliche Geheiminspektorin durch das alte Korea. Wenn sie ihr Medaillon auf den Boden schlägt, beginnt das Gericht von Yama, dem König der Toten. Wer falschliegt, wird geholt. Auch sie selbst.",
@@ -340,6 +347,8 @@ const T = {
   }
  }
 }[document.body.dataset.page], KEY = 'yamas-secret-inspector.lang';
+// Without a country the link opens the US page on a computer.
+const STORE = { en: 'us', ko: 'kr', ja: 'jp', 'zh-Hant': 'tw', fr: 'fr', es: 'es', de: 'de' };
 
 function match(tag) {
   if (!tag) return null;
@@ -357,6 +366,7 @@ function show(lang) {
     el.src = './assets/images/yamas-secret-inspector/' + lang + '-' + el.dataset.shot + '.webp';
     el.alt = text['s' + el.dataset.shot];
   });
+  document.querySelectorAll('a[data-store]').forEach((el) => { el.href = 'https://apps.apple.com/' + STORE[lang] + '/app/id6852769362'; });
   document.querySelectorAll('a[data-page]').forEach((el) => { el.href = el.dataset.page + '?lang=' + lang; });
   const pick = document.querySelector('select');
   pick.value = lang;
